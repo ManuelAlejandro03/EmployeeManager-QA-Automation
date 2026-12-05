@@ -17,3 +17,8 @@ def api_session():
 @pytest.fixture(scope="session")
 def base_url():
     return "http://localhost:5164"
+
+
+@pytest.fixture(scope="session")
+def ui_base_url():
+    return "http://localhost:4200"
